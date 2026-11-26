@@ -1,863 +1,419 @@
 ﻿<!DOCTYPE html>
-<html lang="en" class="no-js">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <title>karthik</title>
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
-    />
-    <meta name="description" content="karthik resume" />
-    <meta
-      name="keywords"
-      content="vcard, responsive, retina, resume, jquery, css3, bootstrap, portfolio"
-    />
-    <meta name="author" content="karthik" />
-    <link rel="shortcut icon" href="https://karthikkottugumada.com/favicon.ico" />
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karthik Kottugumada · Software Development Lead</title>
+  <meta name="description" content="Karthik Kottugumada — Software Development Lead & Back-end Engineer with 15+ years building scalable APIs and platforms at Frontier, Starbucks, and Microsoft.">
+  <meta name="author" content="Karthik Kottugumada">
 
-    <link rel="stylesheet" href="css/normalize.css" type="text/css" />
-    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css" />
-    <link rel="stylesheet" href="css/owl.carousel.css" type="text/css" />
-    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css" />
-    <link rel="stylesheet" href="css/main.css" type="text/css" />
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://karthikkottugumada.com/">
+  <meta property="og:title"       content="Karthik Kottugumada · Software Development Lead">
+  <meta property="og:description" content="Software Development Lead & Back-end Engineer with 15+ years building scalable APIs and platforms at Frontier, Starbucks, and Microsoft.">
+  <meta property="og:image"       content="https://karthikkottugumada.com/img/main_photo.jpg">
+  <meta property="og:image:alt"   content="Karthik Kottugumada">
 
-    <script src="js/modernizr.custom.js"></script>
-  </head>
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Karthik Kottugumada · Software Development Lead">
+  <meta name="twitter:description" content="Software Development Lead & Back-end Engineer with 15+ years building scalable APIs and platforms.">
+  <meta name="twitter:image"       content="https://karthikkottugumada.com/img/main_photo.jpg">
 
-  <body class="page">
-    <div class="lm-animated-bg"></div>
+  <link rel="icon" href="/favicon.ico">
 
-    <!-- Loading animation -->
-    <div class="preloader">
-      <div class="preloader-animation">
-        <div class="preloader-spinner"></div>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:ital,wght@0,300;0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a href="#" class="nav-logo" aria-label="Karthik Kottugumada — home">KK</a>
+      <ul class="nav-links" role="list">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#beyond">Beyond Code</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <ul role="list">
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#beyond">Beyond Code</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== MAIN ===== -->
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container">
+        <p class="hero-label reveal">Software Development Lead · Back-end Engineer</p>
+        <h1 class="hero-name reveal">Karthik<br>Kottugumada</h1>
+        <p class="hero-summary reveal">
+          16 years leading engineering teams and building high-performance back-end
+          systems at Palo Alto Networks, Frontier, Starbucks, and Microsoft.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="./files/Karthik Kottugumada.pdf" target="_blank" rel="noopener" class="btn btn-primary">Download Résumé</a>
+          <a href="https://www.linkedin.com/in/kottugumadakarthik/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+        </div>
       </div>
-    </div>
-    <!-- /Loading animation -->
+    </section>
 
-    <!-- Scroll To Top Button -->
-    <div class="lmpixels-scroll-to-top"><i class="lnr lnr-chevron-up"></i></div>
-    <!-- /Scroll To Top Button -->
+    <!-- ===================================================
+         EXPERIENCE  (paid professional work only)
+    ==================================================== -->
+    <section id="experience" class="section section--alt">
+      <div class="container">
+        <h2 class="section-title reveal">Experience</h2>
+        <ol class="timeline">
 
-    <div class="page-scroll">
-      <div
-        id="page_container"
-        class="page-container bg-move-effect"
-        data-animation="transition-flip-in-right"
-      >
-        <!-- Header -->
-        <header id="site_header" class="header">
-          <div class="header-content clearfix">
-            <!-- Text Logo -->
-            <div class="text-logo">
-              <a href="index.html">
-                <div class="logo-symbol">K</div>
-                <div class="logo-text">Karthik Kottugumada</div>
-              </a>
-            </div>
-            <!-- /Text Logo -->
-
-            <!-- Navigation -->
-            <div class="site-nav mobile-menu-hide">
-              <ul class="leven-classic-menu site-main-menu">
-                <!-- <li class="menu-item">
-                  <a href="index.html">About Me</a>
-                </li> -->
-
-                <li class="menu-item">
-                  <a href="index.html#experience">Experience</a>
-                </li>
-
-                <li class="menu-item">
-                  <a href="index.html#educationAndTrainigs">Education And Trainings</a>
-                </li>
-
-                <!-- <li class="menu-item">
-                  <a href="resume.html">Résumé</a>
-                </li> -->
-
-                <!-- <li class="menu-item menu-item-has-children"> -->
-                <li class="menu-item">
-                  <a href="blog.html">Blog</a>
-                </li>
-
-                <li class="menu-item">
-                  <a href="contact.html">Contact</a>
-                </li>
+          <!-- Current: Global Cybersecurity Company -->
+          <li class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-period" datetime="2025-05">May 2025 – Present</time>
+              <span class="timeline-company"><a href="https://www.paloaltonetworks.com/" target="_blank" rel="noopener">Palo Alto Networks</a></span>
+              <p class="timeline-contract">Contract via Compunnel Inc. · San Francisco Bay Area, CA</p>
+              <h3 class="timeline-role">Software Development Lead</h3>
+              <p class="timeline-split">Software Development 50% · Design &amp; Architecture 30% · Team Management 20%</p>
+              <ul class="timeline-bullets">
+                <li>Architected production agentic workflows for the software development lifecycle (multi-step orchestration, tool and function calling, context management, and human-in-the-loop approval gates), adopted across engineering teams and cutting 2–3 day tasks to under 30 minutes.</li>
+                <li>Built a custom RAG and retrieval layer over the internal codebase, metadata, and security policies, with identity-aware access controls on what each agent can discover, retrieve, and act on.</li>
+                <li>Defined how AI is governed in production: evaluation frameworks, observability, guardrails, and release gates for LLM workloads across distributed microservices, with AI governance held at 100% Zero Trust compliance.</li>
+                <li>Set the team-wide AI-assisted SDLC workflow through 20+ reusable AI skills, design docs, and security-first code review, and led AI-assisted regeneration of legacy .NET and Java logic into Java/Spring Boot microservices on GCP at 90% accuracy.</li>
               </ul>
             </div>
+          </li>
 
-            <!-- Mobile Menu Toggle -->
-            <a class="menu-toggle mobile-visible">
-              <i class="fa fa-bars"></i>
-            </a>
-            <!-- Mobile Menu Toggle -->
-          </div>
-        </header>
-        <!-- /Header -->
-
-        <div id="main" class="site-main">
-          <div id="main-content" class="single-page-content">
-            <div id="primary" class="content-area">
-              <div
-                id="content"
-                class="page-content site-content single-post"
-                role="main"
-              >
-                <!-- Home Page Top Part -->
-                <div class="row">
-                  <div class="col-xs-12 col-sm-12">
-                    <div class="home-content">
-                      <div class="row flex-v-align">
-                        <div class="col-sm-12 col-md-5 col-lg-5">
-                          <div class="home-photo">
-                            <div
-                              class="hp-inner"
-                              style="
-                                background-image: url(./img/main_photo.jpg);
-                              "
-                            ></div>
-                          </div>
-                        </div>
-
-                        <div class="col-sm-12 col-md-7 col-lg-7">
-                          <div class="home-text hp-left">
-                            <div class="owl-carousel text-rotation">
-                              <div class="item">
-                                <h4>API Developer</h4>
-                              </div>
-                              <div class="item">
-                                <h4>Blogger</h4>
-                              </div>
-                              <div class="item">
-                                <h4>Traveller</h4>
-                              </div>
-                            </div>
-
-                            <h1>Karthik Kottugumada</h1>
-                            <p>
-                              Software Development Lead with 15+ years of
-                              experience, who has a track record of success in
-                              delivering results, leading medium to large global
-                              teams, and providing workable scalable solutions.
-                            </p>
-
-                            <div class="home-buttons">
-                              <a
-                                href="./files/Karthik Kottugumada.pdf"
-                                target="_blank"
-                                class="btn btn-primary"
-                                >Download Résumé</a
-                              >
-                              <!-- <a
-                                href="contact.html"
-                                target="_self"
-                                class="btn btn-secondary"
-                                >Contact</a
-                              > -->
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!-- Home Page Top Part -->
-
-                <!-- Accomplishments -->
-                <div class="row">
-                  <div class="col-xs-12 col-sm-12">
-                    <div class="p-50"></div>
-
-                    <div class="block-title">
-                      <h2>Accomplishments</h2>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="row">
-                  <div class="col-xs-12 col-sm-6">
-                    <div class="info-list-w-icon">
-                      <div class="info-block-w-icon">
-                        <div class="ci-icon">
-                          <i class="fa fa-users"></i>
-                        </div>
-
-                        <div class="ci-text">
-                          <h4>Lead to Succeed</h4>
-                          <p>
-                            Led a team of 5 engineers that delivered one of the
-                            biggest changes in the Starbucks mobile order and
-                            payments system (revamping the Loyalty Points
-                            System). As a result of this change, the in-app
-                            purchases and number of new loyalty customers rose
-                            by 14 percent.
-                          </p>
-                        </div>
-                      </div>
-
-                      <div class="info-block-w-icon">
-                        <div class="ci-icon">
-                          <i class="linecons linecons-study"></i>
-                        </div>
-
-                        <div class="ci-text">
-                          <h4>Learn and Be Curious</h4>
-                          <p>
-                            Added the SQL Datawarehouse integration for Visual
-                            Studio IDE in my capacity as a Software Development
-                            Lead at Microsoft Corporation
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="col-xs-12 col-sm-6">
-                    <div class="info-list-w-icon">
-                      <div class="info-block-w-icon">
-                        <div class="ci-icon">
-                          <i class="linecons linecons-lab"></i>
-                        </div>
-
-                        <div class="ci-text">
-                          <h4>Invent and Simplify</h4>
-                          <p>
-                            Built a resource contracting hub that serves as a
-                            single stop solution for any contractor onboarding
-                            for Microsoft Devices
-                          </p>
-                        </div>
-                      </div>
-
-                      <div class="info-block-w-icon">
-                        <div class="ci-icon">
-                          <i class="linecons linecons-eye"></i>
-                        </div>
-
-                        <div class="ci-text">
-                          <h4>Focus On Change</h4>
-                          <p>
-                            Leading the effort to integrate Frontier equipment
-                            return through UPS and USPS thereby making it easier
-                            for customers to return their equipment and saving
-                            the organization lost cost in unreturned equipment
-                            charges
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!-- /Services -->
-
-                <div class="row">
-                  <div class="col-xs-12 col-sm-12">
-                    <div class="p-20"></div>
-
-                    <!-- Testimonials -->
-                    <div class="block-title">
-                      <h2>Testimonials</h2>
-                    </div>
-
-                    <div
-                      id="testimonials_1"
-                      class="testimonials owl-carousel"
-                      data-mobile-items="1"
-                      data-tablet-items="2"
-                      data-items="2"
-                    >
-                      <!-- Testimonial 1 -->
-                      <div class="testimonial-item">
-                        <!-- Testimonial Content -->
-                        <div class="testimonial-content">
-                          <!-- Picture -->
-                          <div class="testimonial-picture">
-                            <img
-                              src="./img/testimonials/headshot-1.png"
-                              alt="recommendation-1"
-                            />
-                          </div>
-                          <!-- /Picture -->
-
-                          <!-- Testimonial Text -->
-                          <div class="testimonial-text">
-                            <p>
-                              Karthik was able to deliver enterprise level web
-                              applications using Angular and C# on top of the
-                              latest on Azure
-                            </p>
-                          </div>
-                          <!-- /Testimonial Text -->
-
-                          <!-- Testimonial author information -->
-                          <div class="testimonial-author-info">
-                            <h5 class="testimonial-author">Christian Osborn</h5>
-                            <p class="testimonial-firm">
-                              Applied Data Scientist, Microsoft
-                            </p>
-                          </div>
-                          <!-- /Testimonial author information -->
-
-                          <div class="testimonial-icon">
-                            <i class="fa fa-quote-left"></i>
-                          </div>
-
-                          <div class="testimonial-icon-big">
-                            <i class="fa fa-quote-right"></i>
-                          </div>
-                        </div>
-                        <!-- /Testimonial Content -->
-                      </div>
-                      <!-- End of Testimonial 1 -->
-
-                      <!-- Testimonial 2 -->
-                      <div class="testimonial-item">
-                        <!-- Testimonial Content -->
-                        <div class="testimonial-content">
-                          <!-- Picture -->
-                          <div class="testimonial-picture">
-                            <img
-                              src="./img/testimonials/headshot-1.png"
-                              alt="recommendation-2"
-                            />
-                          </div>
-                          <!-- /Picture -->
-
-                          <!-- Testimonial Text -->
-                          <div class="testimonial-text">
-                            <p>
-                              Karthik helped oversee global and offshore efforts
-                              and effectively helped shape the program so that
-                              we exceeded expectations by delivering on time and
-                              on budget.
-                            </p>
-                          </div>
-                          <!-- /Testimonial Text -->
-
-                          <!-- Testimonial author information -->
-                          <div class="testimonial-author-info">
-                            <h5 class="testimonial-author">
-                              Geoffrey De Wilde
-                            </h5>
-                            <p class="testimonial-firm">
-                              Senior Manager, Apple
-                            </p>
-                          </div>
-                          <!-- /Testimonial author information -->
-
-                          <div class="testimonial-icon">
-                            <i class="fa fa-quote-left"></i>
-                          </div>
-
-                          <div class="testimonial-icon-big">
-                            <i class="fa fa-quote-right"></i>
-                          </div>
-                        </div>
-                        <!-- /Testimonial Content -->
-                      </div>
-                      <!-- End of Testimonial 2 -->
-                    </div>
-                    <!-- /Testimonials -->
-
-                    <div class="p-40"></div>
-                  </div>
-                </div>
-
-                <!-- Fun Facts -->
-                <div class="row">
-                  <div class="col-xs-12 col-sm-12">
-                    <div id="funFacts" class="block-title">
-                      <h2>Fun Facts</h2>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="row">
-                  <div class="col-xs-12 col-sm-3">
-                    <div class="lm-info-block gray-default">
-                      <i class="linecons linecons-world"></i>
-                      <h4>Cities Visited</h4>
-                      <span class="lm-info-block-value">263</span>
-                      <span class="lm-info-block-text"></span>
-                    </div>
-                  </div>
-
-                  <div class="col-xs-12 col-sm-3">
-                    <div class="lm-info-block gray-default">
-                      <i class="fas fa-heartbeat"></i>
-                      <h4>Daily Average Steps</h4>
-                      <span class="lm-info-block-value">8,832</span>
-                      <span class="lm-info-block-text"></span>
-                    </div>
-                  </div>
-
-                  <div class="col-xs-12 col-sm-3">
-                    <div class="lm-info-block gray-default">
-                      <i class="linecons linecons-star"></i>
-                      <h4>Awards Won</h4>
-                      <span class="lm-info-block-value">5</span>
-                      <span class="lm-info-block-text"></span>
-                    </div>
-                  </div>
-
-                  <div class="col-xs-12 col-sm-3">
-                    <div class="lm-info-block gray-default">
-                      <i class="linecons linecons-cup"></i>
-                      <h4>Coffee Consumed</h4>
-                      <span class="lm-info-block-value">4,838</span>
-                      <span class="lm-info-block-text"></span>
-                    </div>
-                  </div>
-                </div>
-                <!-- /Fun Facts -->
-
-                <div class="p-40"></div>
-
-                <!-- Leadership Principles -->
-                <div class="row">
-                  <div class="col-xs-12 col-sm-12">
-                    <div class="block-title">
-                      <h2>Leadership Principles</h2>
-                    </div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="col-xs-12 col-sm-6">
-                    <div class="info-list-w-icon">
-                      <div class="info-block-w-icon">
-                        <div class="ci-icon">
-                          <i class="linecons linecons-pen"></i>
-                        </div>
-
-                        <div class="ci-text">
-                          • Think Big and Go far <br />
-                          • Be the best version of yourself <br />
-                          • Clarify what’s important, don’t just share outrage
-                          <br />
-                          • Leave judgement behind and truly listen <br />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                 <!-- /Leadership Principles -->
-                <div class="p-40"></div>
-                <!-- Experience -->
-                <div
-                  id="content"
-                  class="page-content site-content single-post"
-                  role="main"
-                >
-                  <div class="row">
-                    <div class="col-xs-12 col-sm-6">
-                      <div id="experience" class="block-title">
-                        <h2>Experience</h2>
-                      </div>
-
-                      <div id="timeline_1" class="timeline clearfix">
-                        <div class="timeline-item clearfix">
-                          <h5 class="item-period">Aug 2019 - Current</h5>
-                          <span class="item-company"
-                            ><a href="https://frontier.com/" target="_blank">Frontier Communications</a></span
-                          >
-                          <h4 class="item-title">Software Development Lead</h4>
-                          <h5 class="item-company">
-                            Software Development 50 % | Design and Architecture
-                            30% | Team Management 20%
-                          </h5>
-                          <p>
-                            Managing and working with a rapidly growing team of
-                            engineers. Developing APIs to execute enterprise
-                            capabilities as a service for Frontier
-                            Communications US Operations resulting in a leaner
-                            and more scalable suite of applications
-                          </p>
-                          <div class="p-30"></div>
-                        </div>
-
-                        <div class="timeline-item clearfix">
-                          <h5 class="item-period">Sep 2018 – Jul 2019</h5>
-                          <span class="item-company"
-                            ><a href="https://www.starbucks.com/" target="_blank">Starbucks Coffee Company</a></span
-                          >
-                          <h4 class="item-title">Software Development Lead</h4>
-                          <h5 class="item-company">
-                            Software Development 60% | Design and Architecture
-                            25% | Team Management 15%
-                          </h5>
-                          <p>
-                            Designed and developed a new core platform for
-                            Starbucks thereby greatly reducing the maintenance
-                            overhead and implemented a net new multi-tier
-                            redemption feature for the loyalty customers.
-                          </p>
-                          <!-- citation -->
-                        <div class="col-xs-12 col-sm-10">
-                      <a
-                        href="https://stories.starbucks.com/press/2019/starbucks-to-enhance-industry-leading-starbucks-rewards-loyalty-program/"
-                        class="lightbox"
-                      >
-                        <div class="certificate-item clearfix">
-                          <div class="certi-logo">
-                            <img
-                              src="./img/citations/starbucks-logo-png-transparent.png"
-                              alt="starbucks"
-                            />
-                          </div>
-
-                          <div class="certi-content">
-                            <div class="certi-title">
-                              <h4>Starbucks Completely Revamps Its Loyalty Program</h4>
-                            </div>
-                          </div>
-                        </div>
-                      </a>
-                    </div>
-                    <div class="col-xs-12 col-sm-10">
-                      <a
-                        href="https://stories.starbucks.com/press/2019/starbucks-unveils-express-retail-store-experience-in-beijing-starbucks-now/"
-                        class="lightbox"
-                      >
-                        <div class="certificate-item clearfix">
-                          <div class="certi-logo">
-                            <img
-                              src="./img/citations/starbucks-logo-png-transparent.png"
-                              alt="starbucks"
-                            />
-                          </div>
-
-                          <div class="certi-content">
-                            <div class="certi-title">
-                              <h4>Starbucks Unveils Express Retail Store Experience</h4>
-                            </div>
-                          </div>
-                        </div>
-                      </a>
-                    </div>
-                    <!-- end citation -->
-                    </div>
-
-                        <div class="timeline-item clearfix">
-                          <h5 class="item-period">Jan 2018 – Aug 2018</h5>
-                          <span class="item-company"><a href="https://www.microsoft.com/" target="_blank">Microsoft</a></span>
-                          <h4 class="item-title">Software Development Lead</h4>
-                          <h5 class="item-company">
-                            Software Development 70% | Design and Architecture
-                            20% | Team Management 10%
-                          </h5>
-                          <p>
-                            Managed all aspects of the engineering process,
-                            including architecture, implementation, security,
-                            compliance, and quality for adding new features and
-                            updating Visual Studio IDE
-                          </p>
-                          <!-- citation -->
-                      <div class="col-xs-12 col-sm-10">
-                      <a
-                        href="https://docs.microsoft.com/en-us/azure/synapse-analytics/sql-data-warehouse/sql-data-warehouse-query-visual-studio"
-                        class="lightbox"
-                      >
-                        <div class="certificate-item clearfix">
-                          <div class="certi-logo">
-                            <img
-                              src="./img/citations/microsoft-logo-png-transparent.png"
-                              alt="starbucks"
-                            />
-                          </div>
-
-                          <div class="certi-content">
-                            <div class="certi-title">
-                              <h4>Azure SQL Datawarehouse Integrates with Visual Studio</h4>
-                            </div>
-                          </div>
-                        </div>
-                      </a>
-                    </div>
-                    <!-- end citation -->
-                        </div>
-                      </div>
-                    </div>
-
-                    <div class="col-xs-12 col-sm-6">
-                      <!-- <div class="block-title">
-                      <h2>Experience</h2>
-                    </div> -->
-                      <div id="timeline_2" class="timeline clearfix">
-                        <div class="timeline-item clearfix" style="padding-top: 70px;">
-                          <h5 class="item-period current">
-                            Apr 2015 – Jan 2018
-                          </h5>
-                          <span class="item-company"><a href="https://www.microsoft.com/en-us/devices/worldwide" target="_blank">Microsoft Devices</a></span>
-                          <h4 class="item-title">
-                            Senior Software Development Engineer
-                          </h4>
-                          <h5 class="item-company">
-                            Software Development 75% | Architecture and Design
-                            15% | Mentoring 10%
-                          </h5>
-                          <p>
-                            Designed and developed the Devices Resource
-                            Contracting tool for Windows Devices Group resulting
-                            in greatly improving the experience and overall
-                            process of contractor onboarding within the Devices
-                            Engineering Organization. This application still
-                            serves as the go to application for onboarding new
-                            approved suppliers.
-                          </p>
-                        </div>
-
-                        <div class="timeline-item clearfix">
-                          <h5 class="item-period">May 2013 – Apr 2015</h5>
-                          <span class="item-company"
-                            ><a href="https://www.microsoft.com/" target="_blank">Microsoft</a>  (Contract: <a href="https://www.infosys.com/" target="_blank">Infosys</a>)</span
-                          >
-                          <h4 class="item-title">
-                            Senior Software Development Engineer
-                          </h4>
-                          <h5 class="item-company">
-                            Software Development 75% | Architecture and Design
-                            15% | Mentoring 10%
-                          </h5>
-                          <p>
-                            Led, worked on, and managed a large cross functional
-                            19-person global team to help develop and sustain
-                            applications developed to assist Microsoft partners
-                            worldwide in reducing the time from content search
-                            and discovery to download
-                          </p>
-
-                  <!-- citation -->
-                      <div class="col-xs-12 col-sm-10">
-                      <a
-                        href="https://partner.microsoft.com/en-in/explore"
-                        class="lightbox"
-                      >
-                        <div class="certificate-item clearfix">
-                          <div class="certi-logo">
-                            <img
-                              src="./img/citations/microsoft-logo-png-transparent.png"
-                              alt="starbucks"
-                            />
-                          </div>
-
-                          <div class="certi-content">
-                            <div class="certi-title">
-                              <h4>Microsoft Launches an Updated Partner Portal</h4>
-                            </div>
-                          </div>
-                        </div>
-                      </a>
-                    </div>
-                    <!-- end citation -->
-                                       <!-- citation -->
-                      <div class="col-xs-12 col-sm-10">
-                      <a
-                        href="https://www.microsoftpartnercommunity.com/t5/Get-trained/Introducing-our-New-Learning-Portal-for-Partners/m-p/2437"
-                        class="lightbox"
-                      >
-                        <div class="certificate-item clearfix">
-                          <div class="certi-logo">
-                            <img
-                              src="./img/citations/microsoft-logo-png-transparent.png"
-                              alt="starbucks"
-                            />
-                          </div>
-
-                          <div class="certi-content">
-                            <div class="certi-title">
-                              <h4>Partners Can Now Choose Their Learning Paths</h4>
-                            </div>
-                          </div>
-                        </div>
-                      </a>
-                    </div>
-                    <!-- end citation -->
-                        </div>
-
-                        <div class="timeline-item clearfix">
-                          <h5 class="item-period">Feb 2010 – Sep 2011</h5>
-                          <span class="item-company"
-                            ><a href="https://www.microsoft.com/" target="_blank">Microsoft</a>(Contract: <a href="https://www.infosys.com/" target="_blank">Infosys</a>)</span
-                          >
-                          <h4 class="item-title">
-                            Software Development Engineer
-                          </h4>
-                          <h5 class="item-company">
-                            Software Development 85% | Requirements Gathering
-                            10% | Code Reviews and Enhancements 5%
-                          </h5>
-                          <p>
-                            Developed the console version of SQL Server
-                            Migration Assistant that supports migration of MySQL
-                            and Oracle projects to SQL Server
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="col-xs-12 col-sm-12">
-                    <div class="p-20"></div>
-
-                    <div id="educationAndTrainigs",class="block-title">
-                      <h2>Education and Trainings</h2>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="row">
-                  <div class="row">
-                    <div class="col-xs-12 col-sm-6">
-                      <a
-                        href="https://www.linkedin.com/school/13411/?legacySchoolId=13411&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BiMZ%2BI12FTTqLfor4goZt6A%3D%3D&licu=urn%3Ali%3Acontrol%3Ad_flagship3_profile_view_base-background_details_school"
-                        class="lightbox"
-                      >
-                        <div class="certificate-item clearfix">
-                          <div class="certi-logo">
-                            <img
-                              src="./img/resume/andhraUniversity.png"
-                              alt="logo"
-                            />
-                          </div>
-
-                          <div class="certi-content">
-                            <div class="certi-title">
-                              <h4>Bachelors of Engineering</h4>
-                            </div>
-
-                            <div class="certi-id">
-                              <span
-                                >Electronics and Instrumentation
-                                Engineering</span
-                              >
-                            </div>
-                            <div class="certi-date">
-                              <span>2007</span>
-                            </div>
-
-                            <div class="certi-company">
-                              <span>Andhra University</span>
-                            </div>
-                          </div>
-                        </div>
-                      </a>
-                    </div>
-
-                    <div class="col-xs-12 col-sm-6">
-                      <a
-                        href="https://docs.microsoft.com/en-us/learn/certifications/azure-administrator/"
-                        class="lightbox"
-                      >
-                        <div class="certificate-item clearfix">
-                          <div class="certi-logo">
-                            <img
-                              src="./img/resume/azureAssociate.png"
-                              alt="logo"
-                            />
-                          </div>
-
-                          <div class="certi-content">
-                            <div class="certi-title">
-                              <h4>
-                                Microsoft Certified: Azure Developer Associate
-                              </h4>
-                            </div>
-
-                            <div class="certi-id">
-                              <span>ASSOCIATE CERTIFICATION</span>
-                            </div>
-
-                            <div class="certi-date">
-                              <span>2019</span>
-                            </div>
-
-                            <div class="certi-company">
-                              <span>Microsoft</span>
-                            </div>
-                          </div>
-                        </div>
-                      </a>
-                    </div>
-                  <!-- <div class="row">
-                    <div class="col-xs-12 col-sm-6">
-                      <a
-                        href="https://aws.amazon.com/certification/certified-developer-associate/"
-                        class="lightbox"
-                      >
-                        <div class="certificate-item clearfix">
-                          <div class="certi-logo">
-                            <img
-                              src="./img/resume/AWS-Certified_Developer_Associate.png"
-                              alt="logo"
-                            />
-                          </div>
-
-                          <div class="certi-content">
-                            <div class="certi-title">
-                              <h4>AWS Certified: Developer Associate</h4>
-                            </div>
-
-                            <div class="certi-id">
-                              <span>Associate Certification</span>
-                            </div>
-                            <div class="certi-date">
-                              <span>2020</span>
-                            </div>
-
-                            <div class="certi-company">
-                              <span>AWS</span>
-                            </div>
-                          </div>
-                        </div>
-                      </a>
-                    </div>
-                  </div> -->
-                </div>
-              </div>
+          <!-- Frontier Communications -->
+          <li class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-period" datetime="2019-08">Aug 2019 – May 2025</time>
+              <span class="timeline-company">
+                <a href="https://frontier.com/" target="_blank" rel="noopener">Frontier Communications</a>
+              </span>
+              <p class="timeline-contract">Contract via Compunnel Inc. · Greater Seattle Area</p>
+              <h3 class="timeline-role">Software Development Lead</h3>
+              <p class="timeline-split">Software Development 50% · Design &amp; Architecture 30% · Team Management 20%</p>
+              <ul class="timeline-bullets">
+                <li>Architected and delivered a cloud-native platform using .NET Core and Docker that streamlined integrations across loyalty, payment, and mobile order systems, reducing feature rollout time by 40%.</li>
+                <li>Introduced structured logging, Prometheus metrics, and application-level alerting, cutting incident triage time by 35% across distributed services.</li>
+                <li>Defined and enforced CI/CD workflows via GitHub Actions and Azure DevOps, improving deployment frequency by 45% and significantly reducing rollbacks.</li>
+              </ul>
             </div>
-          </div>
+          </li>
+
+          <!-- Starbucks -->
+          <li class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-period" datetime="2018-08">Aug 2018 – Aug 2019</time>
+              <span class="timeline-company">
+                <a href="https://www.starbucks.com/" target="_blank" rel="noopener">Starbucks Coffee Company</a>
+              </span>
+              <p class="timeline-contract">Contract via Compunnel Inc. · Greater Seattle Area</p>
+              <h3 class="timeline-role">Senior Software Development Engineer</h3>
+              <p class="timeline-split">Software Development 60% · Design &amp; Architecture 25% · Team Management 15%</p>
+              <ul class="timeline-bullets">
+                <li>Led design and delivery of a modular loyalty redemption platform with secure service-to-service communication using OAuth2 and Kafka, supporting 3M+ active weekly users.</li>
+                <li>Delivered a Docker-based local development and test environment, cutting developer onboarding time by 50% and raising test coverage to 85%.</li>
+                <li>Led a team of 5 engineers on a revamp of the Loyalty Points System, contributing to a 14% rise in in-app purchases and new loyalty customers.</li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- Microsoft SDL -->
+          <li class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-period" datetime="2018-01">Jan 2018 – Jul 2018</time>
+              <span class="timeline-company">
+                <a href="https://www.microsoft.com/" target="_blank" rel="noopener">Microsoft</a>
+              </span>
+              <p class="timeline-contract">Redmond, WA</p>
+              <h3 class="timeline-role">Software Development Lead</h3>
+              <p class="timeline-split">Software Development 75% · Architecture and Design 15% · Mentoring 10%</p>
+              <ul class="timeline-bullets">
+                <li>Added features to Visual Studio supporting data tools integration, including import, build, deploy, and publish workflows for SQL Datawarehouse instances.</li>
+                <li>Updated the underlying framework supporting new platform integration to Visual Studio, one of the most-requested features, saving customers from rebuilding all objects with each release.</li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- Microsoft Devices -->
+          <li class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-period" datetime="2015-04">Apr 2015 – Jan 2018</time>
+              <span class="timeline-company">
+                <a href="https://www.microsoft.com/en-us/devices/worldwide" target="_blank" rel="noopener">Microsoft Devices Group</a>
+              </span>
+              <p class="timeline-contract">Redmond, WA</p>
+              <h3 class="timeline-role">Senior Software Development Engineer</h3>
+              <p class="timeline-split">Software Development 75% · Architecture and Design 15% · Mentoring 10%</p>
+              <ul class="timeline-bullets">
+                <li>Managed and led a team of developers building critical, quality-focused applications for the Microsoft Devices Group.</li>
+                <li>Designed and developed the Devices Resource Contracting (DRC) tool, a rich, responsive web application that saved the organization a few hundred thousand dollars per month and hundreds of engineering hours by automating manual contractor onboarding.</li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- Microsoft via Infosys -->
+          <li class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-period" datetime="2013-05">May 2013 – Apr 2015</time>
+              <span class="timeline-company">
+                <a href="https://www.microsoft.com/" target="_blank" rel="noopener">Microsoft</a>
+              </span>
+              <p class="timeline-contract">Contract via Infosys · Redmond, WA</p>
+              <h3 class="timeline-role">Senior Software Development Engineer</h3>
+              <ul class="timeline-bullets">
+                <li>Led and managed a 19-person global cross-functional team developing and sustaining applications supporting Microsoft partners worldwide.</li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- BP via Infosys -->
+          <li class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-period" datetime="2011-10">Oct 2011 – May 2013</time>
+              <span class="timeline-company">BP</span>
+              <p class="timeline-contract">Contract via Infosys</p>
+              <h3 class="timeline-role">Senior Software Development Engineer</h3>
+              <ul class="timeline-bullets">
+                <li>Built custom webparts and reusable components for BP's offshore operations site, enabling early detection and mitigation of pipeline faults.</li>
+                <li>Proposed a new reference architecture model for custom video upload, transcoding, hosting, and playback in SharePoint 2010.</li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- Walmart via Infosys -->
+          <li class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-period" datetime="2007-05">May 2007 – May 2012</time>
+              <span class="timeline-company">Walmart</span>
+              <p class="timeline-contract">Contract via Infosys</p>
+              <h3 class="timeline-role">Software Development Engineer</h3>
+              <ul class="timeline-bullets">
+                <li>Developed the console version of SQL Server Migration Assistant, supporting migration of MySQL and Oracle projects to SQL Server.</li>
+                <li>Reengineered an application-wide search tool for the Walmart pharmacy application.</li>
+              </ul>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         INDEPENDENT PROJECTS  (TransitLab · FireCluster)
+    ==================================================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Independent Projects</h2>
+        <div class="projects-grid">
+
+          <!-- TransitLab -->
+          <article class="project-card reveal">
+            <div class="project-header">
+              <h3 class="project-title">TransitLab</h3>
+              <span class="project-badge">Live</span>
+            </div>
+            <p class="project-desc">
+              Exoplanet transit search &amp; vetting on NASA Kepler archive data: BLS period
+              search, alias correction, and an honest-features ML classifier trained on the
+              NASA Exoplanet Archive.
+            </p>
+            <div class="project-metrics">
+              <span class="metric-chip">72% known-system recovery (36/50)</span>
+              <span class="metric-chip">95% synthetic-injection recovery</span>
+              <span class="metric-chip">0% false-positive rate</span>
+            </div>
+            <div class="project-stack">
+              Python · Lightkurve/MAST · scikit-learn · Postgres (Neon) · GitHub Actions · Render
+            </div>
+            <a href="https://transitlab.onrender.com/" target="_blank" rel="noopener" class="btn btn-outline">Live site ↗</a>
+          </article>
+
+          <!-- FireCluster CA -->
+          <article class="project-card reveal">
+            <div class="project-header">
+              <h3 class="project-title">FireCluster CA</h3>
+              <span class="project-badge">Live</span>
+            </div>
+            <p class="project-desc">
+              Live California wildfire tracker built on NASA FIRMS satellite data, with
+              clustering and a public GeoJSON API.
+            </p>
+            <div class="project-metrics"></div>
+            <div class="project-stack">
+              Python · FastAPI · NASA FIRMS · Render
+            </div>
+            <a href="https://firecluster.onrender.com/" target="_blank" rel="noopener" class="btn btn-outline">Live site ↗</a>
+          </article>
+
+          <!-- Kaffiene -->
+          <article class="project-card reveal">
+            <div class="project-header">
+              <h3 class="project-title">Kaffiene</h3>
+              <span class="project-badge">Shipped</span>
+            </div>
+            <p class="project-desc">
+              A mobile app for tracking and refining coffee brews — log brew method, bean
+              origin, grind size, dose, yield, water temperature and tasting notes, attach
+              photos and save recipes. All data stays on-device: no account, no cloud, no ads.
+            </p>
+            <div class="project-metrics">
+              <span class="metric-chip">Shipped iOS + Android</span>
+              <span class="metric-chip">On-device only</span>
+              <span class="metric-chip">Built from scratch</span>
+            </div>
+            <div class="project-stack">
+              Expo / React Native · TypeScript · SQLite · EAS Build + GitHub Actions
+            </div>
+            <div class="project-links">
+              <a href="https://apps.apple.com/app/id6757625273" target="_blank" rel="noopener" class="btn btn-outline">App Store ↗</a>
+              <a href="https://play.google.com/store/apps/details?id=com.kaffiene.app" target="_blank" rel="noopener" class="btn btn-outline">Google Play ↗</a>
+              <a href="https://github.com/Kottugumada/Kaffiene" target="_blank" rel="noopener" class="btn btn-ghost-sm">GitHub ↗</a>
+            </div>
+            <a href="https://kottugumada.github.io/Kaffiene/privacy-policy" target="_blank" rel="noopener" class="project-privacy">Privacy Policy</a>
+          </article>
+
         </div>
+      </div>
+    </section>
 
-        <!-- Footer -->
-        <footer class="site-footer clearfix">
-          <div class="footer-social">
-            <ul class="footer-social-links">
-              <li>
-                <a href="https://www.linkedin.com/in/kottugumadakarthik/" target="_blank">LinkedIn</a>
-              </li>
+    <!-- SKILLS -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <h2 class="section-title reveal">Skills</h2>
+        <div class="skills-grid">
 
-              <li>
-                <a href="https://karthikkottugumada.medium.com/" target="_blank">Medium</a>
-              </li>
-              <li>
-                <a href="https://github.com/Kottugumada" target="_blank">GitHub</a>
-              </li>
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Languages</h3>
+            <ul class="skill-tags" role="list">
+              <li>C# / .NET</li>
+              <li>Python</li>
+              <li>TypeScript / JavaScript</li>
+              <li>SQL</li>
             </ul>
           </div>
 
-          <div class="footer-copyrights">
-            <p>© 2021 All rights reserved. Karthik.</p>
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Cloud &amp; Platforms</h3>
+            <ul class="skill-tags" role="list">
+              <li>Azure</li>
+              <li>AWS</li>
+              <li>GitHub Actions</li>
+              <li>Render</li>
+            </ul>
           </div>
-        </footer>
-        <!-- /Footer -->
-      </div>
-    </div>
 
-    <script src="js/jquery-3.5.1.min.js"></script>
-    <script src="js/imagesloaded.pkgd.min.js"></script>
-    <script src="https://www.google.com/recaptcha/api.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/jquery.shuffle.min.js"></script>
-    <script src="js/masonry.pkgd.min.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.magnific-popup.min.js"></script>
-    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCrDf32aQTCVENBhFJbMBKOUTiUAABtC2o"></script>
-    <script src="js/jquery.googlemap.js"></script>
-    <script src="js/validator.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/stickyHeader.js"></script>
-  </body>
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Frameworks &amp; APIs</h3>
+            <ul class="skill-tags" role="list">
+              <li>REST APIs</li>
+              <li>FastAPI</li>
+              <li>Angular</li>
+              <li>scikit-learn</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Databases</h3>
+            <ul class="skill-tags" role="list">
+              <li>SQL Server</li>
+              <li>PostgreSQL</li>
+              <li>Azure SQL</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Leadership</h3>
+            <ul class="skill-tags" role="list">
+              <li>Global team management</li>
+              <li>Architecture &amp; design</li>
+              <li>Agile / Scrum</li>
+              <li>Mentoring</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Certifications</h3>
+            <ul class="skill-tags" role="list">
+              <li>Azure Developer Associate (2019)</li>
+              <li>B.E. Electronics &amp; Instrumentation<br>Andhra University (2007)</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         BEYOND CODE  (personal interests — not work)
+    ==================================================== -->
+    <section id="beyond" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Beyond Code</h2>
+        <div class="beyond-grid">
+
+          <div class="beyond-block reveal">
+            <div class="beyond-icon" aria-hidden="true">✦</div>
+            <div class="beyond-text">
+              <h3 class="beyond-heading">Astrophotography</h3>
+              <p>
+                Amateur astrophotographer shooting deep-sky objects from Bortle 4 skies
+                in Morgan Hill, CA with a ZWO Seestar. Published as
+                <a href="https://www.instagram.com/lightyears.near/" target="_blank" rel="noopener">@lightyears.near</a>
+                on Instagram.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Social links">
+        <a href="https://www.linkedin.com/in/kottugumadakarthik/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Kottugumada" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://karthikkottugumada.medium.com/" target="_blank" rel="noopener">Medium</a>
+        <a href="https://www.instagram.com/lightyears.near/" target="_blank" rel="noopener">Instagram</a>
+        <a href="./files/Karthik Kottugumada.pdf" target="_blank" rel="noopener">Résumé PDF</a>
+      </nav>
+      <p class="footer-copy">© 2024 Karthik Kottugumada</p>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
+</body>
 </html>
