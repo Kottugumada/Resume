@@ -1,4 +1,9 @@
-/* scroll reveal */
+/* hero: show immediately — no fade-in delay on first paint */
+document.querySelectorAll('.hero .reveal').forEach(el => {
+  el.classList.add('visible');
+});
+
+/* scroll reveal for everything else */
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -8,7 +13,7 @@ const revealObserver = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.08, rootMargin: '0px 0px -32px 0px' });
 
-document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+document.querySelectorAll('.reveal:not(.visible)').forEach(el => revealObserver.observe(el));
 
 /* mobile nav */
 const toggle    = document.querySelector('.nav-toggle');
@@ -43,3 +48,7 @@ const sectionObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.35 });
 
 sections.forEach(s => sectionObserver.observe(s));
+
+/* auto-update copyright year */
+const yearEl = document.getElementById('footer-year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
