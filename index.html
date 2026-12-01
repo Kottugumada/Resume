@@ -12,21 +12,21 @@
   <meta property="og:url"         content="https://karthikkottugumada.com/">
   <meta property="og:title"       content="Karthik Kottugumada · Software Development Lead">
   <meta property="og:description" content="Software Development Lead & Back-end Engineer with 16 years building scalable APIs and platforms at Palo Alto Networks, Frontier, Starbucks, and Microsoft.">
-  <meta property="og:image"       content="https://karthikkottugumada.com/img/main_photo.jpg">
-  <meta property="og:image:alt"   content="Karthik Kottugumada">
+  <meta property="og:image"       content="https://karthikkottugumada.com/img/beyond-code-hero.jpg">
+  <meta property="og:image:alt"   content="Lagoon Nebula (M8) astrophotography by Karthik Kottugumada">
 
   <!-- Twitter Card -->
   <meta name="twitter:card"        content="summary_large_image">
   <meta name="twitter:title"       content="Karthik Kottugumada · Software Development Lead">
   <meta name="twitter:description" content="Software Development Lead & Back-end Engineer with 16 years building scalable APIs and platforms.">
-  <meta name="twitter:image"       content="https://karthikkottugumada.com/img/main_photo.jpg">
+  <meta name="twitter:image"       content="https://karthikkottugumada.com/img/beyond-code-hero.jpg">
 
   <link rel="icon" href="/favicon.ico">
 
-  <!-- Google Fonts -->
+  <!-- Google Fonts: Fraunces + Inter + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:ital,wght@0,300;0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:ital,wght@0,300;0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/site.css">
 </head>
@@ -64,21 +64,17 @@
 
     <!-- HERO -->
     <section class="hero" aria-label="Introduction">
-      <div class="container hero-container">
-        <div class="hero-text">
-          <p class="hero-label">Software Development Lead · Back-end Engineer</p>
-          <h1 class="hero-name">Karthik<br>Kottugumada</h1>
-          <p class="hero-summary">
-            16 years leading engineering teams and building high-performance back-end
-            systems at Palo Alto Networks, Frontier, Starbucks, and Microsoft.
-          </p>
-          <div class="hero-actions">
-            <a href="./files/Karthik Kottugumada.pdf" target="_blank" rel="noopener" class="btn btn-primary">Download Résumé</a>
-            <a href="https://www.linkedin.com/in/kottugumadakarthik/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
-          </div>
-        </div>
-        <div class="hero-photo">
-          <img src="img/main_photo.jpg" alt="Karthik Kottugumada" width="280" height="280" loading="eager">
+      <div class="container">
+        <p class="hero-label">Software Development Lead · Back-end Engineer</p>
+        <h1 class="hero-name">Karthik<br>Kottugumada</h1>
+        <p class="hero-coords">37.13° N, 121.65° W — MORGAN HILL, CA</p>
+        <p class="hero-summary">
+          16 years leading engineering teams and building high-performance back-end
+          systems at Palo Alto Networks, Frontier, Starbucks, and Microsoft.
+        </p>
+        <div class="hero-actions">
+          <a href="./files/Karthik Kottugumada.pdf" target="_blank" rel="noopener" class="btn-primary">Download Résumé</a>
+          <a href="https://www.linkedin.com/in/kottugumadakarthik/" target="_blank" rel="noopener" class="btn-text">LinkedIn ↗</a>
         </div>
       </div>
     </section>
@@ -88,208 +84,144 @@
     ==================================================== -->
     <section id="experience" class="section section--alt">
       <div class="container">
-        <h2 class="section-title reveal">Experience</h2>
-        <ol class="timeline">
+        <h2 class="section-title"><span class="section-num">01 —</span> Experience</h2>
+        <div class="exp-list">
 
           <!-- Current: Palo Alto Networks -->
-          <li class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <time class="timeline-period" datetime="2025-05">May 2025 – Present</time>
-              <span class="timeline-company"><a href="https://www.paloaltonetworks.com/" target="_blank" rel="noopener">Palo Alto Networks</a></span>
-              <p class="timeline-contract">Contract via Compunnel Inc. · San Francisco Bay Area, CA</p>
-              <h3 class="timeline-role">Software Development Lead</h3>
-              <div class="role-splits" aria-label="Software Development 50%, Design and Architecture 30%, Team Management 20%">
-                <div class="role-splits-bar">
-                  <div style="width:50%" title="Software Development 50%"></div>
-                  <div style="width:30%" title="Design &amp; Architecture 30%"></div>
-                  <div style="width:20%" title="Team Management 20%"></div>
-                </div>
-                <p class="role-splits-labels">Dev 50% · Arch 30% · Lead 20%</p>
-              </div>
-              <ul class="timeline-bullets">
+          <div class="exp-entry">
+            <div class="exp-meta">
+              <time class="exp-date" datetime="2025-05">May 2025 – Present</time>
+              <span class="exp-co"><a href="https://www.paloaltonetworks.com/" target="_blank" rel="noopener">Palo Alto Networks</a></span>
+              <span class="exp-contract">Contract via Compunnel Inc. · San Francisco Bay Area, CA</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Software Development Lead</h3>
+              <ul class="exp-bullets">
                 <li>Architected production agentic workflows for the software development lifecycle (multi-step orchestration, tool and function calling, context management, and human-in-the-loop approval gates), adopted across engineering teams and cutting 2–3 day tasks to under 30 minutes.</li>
                 <li>Built a custom RAG and retrieval layer over the internal codebase, metadata, and security policies, with identity-aware access controls on what each agent can discover, retrieve, and act on.</li>
                 <li>Defined how AI is governed in production: evaluation frameworks, observability, guardrails, and release gates for LLM workloads across distributed microservices, with AI governance held at 100% Zero Trust compliance.</li>
                 <li>Set the team-wide AI-assisted SDLC workflow through 20+ reusable AI skills, design docs, and security-first code review, and led AI-assisted regeneration of legacy .NET and Java logic into Java/Spring Boot microservices on GCP at 90% accuracy.</li>
               </ul>
             </div>
-          </li>
+          </div>
 
           <!-- Frontier Communications -->
-          <li class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <time class="timeline-period" datetime="2019-08">Aug 2019 – May 2025</time>
-              <span class="timeline-company">
-                <a href="https://frontier.com/" target="_blank" rel="noopener">Frontier Communications</a>
-              </span>
-              <p class="timeline-contract">Contract via Compunnel Inc. · Greater Seattle Area</p>
-              <h3 class="timeline-role">Software Development Lead</h3>
-              <div class="role-splits" aria-label="Software Development 50%, Design and Architecture 30%, Team Management 20%">
-                <div class="role-splits-bar">
-                  <div style="width:50%" title="Software Development 50%"></div>
-                  <div style="width:30%" title="Design &amp; Architecture 30%"></div>
-                  <div style="width:20%" title="Team Management 20%"></div>
-                </div>
-                <p class="role-splits-labels">Dev 50% · Arch 30% · Lead 20%</p>
-              </div>
-              <ul class="timeline-bullets">
+          <div class="exp-entry">
+            <div class="exp-meta">
+              <time class="exp-date" datetime="2019-08">Aug 2019 – May 2025</time>
+              <span class="exp-co"><a href="https://frontier.com/" target="_blank" rel="noopener">Frontier Communications</a></span>
+              <span class="exp-contract">Contract via Compunnel Inc. · Greater Seattle Area</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Software Development Lead</h3>
+              <ul class="exp-bullets">
                 <li>Architected and delivered a cloud-native platform using .NET Core and Docker that streamlined integrations across loyalty, payment, and mobile order systems, reducing feature rollout time by 40%.</li>
                 <li>Introduced structured logging, Prometheus metrics, and application-level alerting, cutting incident triage time by 35% across distributed services.</li>
                 <li>Defined and enforced CI/CD workflows via GitHub Actions and Azure DevOps, improving deployment frequency by 45% and significantly reducing rollbacks.</li>
               </ul>
             </div>
-          </li>
+          </div>
 
           <!-- Starbucks -->
-          <li class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <time class="timeline-period" datetime="2018-08">Aug 2018 – Aug 2019</time>
-              <span class="timeline-company">
-                <a href="https://www.starbucks.com/" target="_blank" rel="noopener">Starbucks Coffee Company</a>
-              </span>
-              <p class="timeline-contract">Contract via Compunnel Inc. · Greater Seattle Area</p>
-              <h3 class="timeline-role">Senior Software Development Engineer</h3>
-              <div class="role-splits" aria-label="Software Development 60%, Design and Architecture 25%, Team Management 15%">
-                <div class="role-splits-bar">
-                  <div style="width:60%" title="Software Development 60%"></div>
-                  <div style="width:25%" title="Design &amp; Architecture 25%"></div>
-                  <div style="width:15%" title="Team Management 15%"></div>
-                </div>
-                <p class="role-splits-labels">Dev 60% · Arch 25% · Lead 15%</p>
-              </div>
-              <ul class="timeline-bullets">
+          <div class="exp-entry">
+            <div class="exp-meta">
+              <time class="exp-date" datetime="2018-08">Aug 2018 – Aug 2019</time>
+              <span class="exp-co"><a href="https://www.starbucks.com/" target="_blank" rel="noopener">Starbucks Coffee Company</a></span>
+              <span class="exp-contract">Contract via Compunnel Inc. · Greater Seattle Area</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Senior Software Development Engineer</h3>
+              <ul class="exp-bullets">
                 <li>Led design and delivery of a modular loyalty redemption platform with secure service-to-service communication using OAuth2 and Kafka, supporting 3M+ active weekly users.</li>
                 <li>Delivered a Docker-based local development and test environment, cutting developer onboarding time by 50% and raising test coverage to 85%.</li>
                 <li>Led a team of 5 engineers on a revamp of the Loyalty Points System, contributing to a 14% rise in in-app purchases and new loyalty customers.</li>
               </ul>
             </div>
-          </li>
+          </div>
 
           <!-- Microsoft SDL -->
-          <li class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <time class="timeline-period" datetime="2018-01">Jan 2018 – Jul 2018</time>
-              <span class="timeline-company">
-                <a href="https://www.microsoft.com/" target="_blank" rel="noopener">Microsoft</a>
-              </span>
-              <p class="timeline-contract">Redmond, WA</p>
-              <h3 class="timeline-role">Software Development Lead</h3>
-              <div class="role-splits" aria-label="Software Development 75%, Architecture and Design 15%, Mentoring 10%">
-                <div class="role-splits-bar">
-                  <div style="width:75%" title="Software Development 75%"></div>
-                  <div style="width:15%" title="Architecture and Design 15%"></div>
-                  <div style="width:10%" title="Mentoring 10%"></div>
-                </div>
-                <p class="role-splits-labels">Dev 75% · Arch 15% · Mentoring 10%</p>
-              </div>
-              <ul class="timeline-bullets">
+          <div class="exp-entry">
+            <div class="exp-meta">
+              <time class="exp-date" datetime="2018-01">Jan 2018 – Jul 2018</time>
+              <span class="exp-co"><a href="https://www.microsoft.com/" target="_blank" rel="noopener">Microsoft</a></span>
+              <span class="exp-contract">Redmond, WA</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Software Development Lead</h3>
+              <ul class="exp-bullets">
                 <li>Added features to Visual Studio supporting data tools integration, including import, build, deploy, and publish workflows for SQL Datawarehouse instances.</li>
                 <li>Updated the underlying framework supporting new platform integration to Visual Studio, one of the most-requested features, saving customers from rebuilding all objects with each release.</li>
               </ul>
             </div>
-          </li>
+          </div>
 
           <!-- Microsoft Devices -->
-          <li class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <time class="timeline-period" datetime="2015-04">Apr 2015 – Jan 2018</time>
-              <span class="timeline-company">
-                <a href="https://www.microsoft.com/en-us/devices/worldwide" target="_blank" rel="noopener">Microsoft Devices Group</a>
-              </span>
-              <p class="timeline-contract">Redmond, WA</p>
-              <h3 class="timeline-role">Senior Software Development Engineer</h3>
-              <div class="role-splits" aria-label="Software Development 75%, Architecture and Design 15%, Mentoring 10%">
-                <div class="role-splits-bar">
-                  <div style="width:75%" title="Software Development 75%"></div>
-                  <div style="width:15%" title="Architecture and Design 15%"></div>
-                  <div style="width:10%" title="Mentoring 10%"></div>
-                </div>
-                <p class="role-splits-labels">Dev 75% · Arch 15% · Mentoring 10%</p>
-              </div>
-              <ul class="timeline-bullets">
+          <div class="exp-entry">
+            <div class="exp-meta">
+              <time class="exp-date" datetime="2015-04">Apr 2015 – Jan 2018</time>
+              <span class="exp-co"><a href="https://www.microsoft.com/en-us/devices/worldwide" target="_blank" rel="noopener">Microsoft Devices Group</a></span>
+              <span class="exp-contract">Redmond, WA</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Senior Software Development Engineer</h3>
+              <ul class="exp-bullets">
                 <li>Managed and led a team of developers building critical, quality-focused applications for the Microsoft Devices Group.</li>
                 <li>Designed and developed the Devices Resource Contracting (DRC) tool, a rich, responsive web application that saved the organization a few hundred thousand dollars per month and hundreds of engineering hours by automating manual contractor onboarding.</li>
               </ul>
             </div>
-          </li>
+          </div>
 
           <!-- Microsoft via Infosys -->
-          <li class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <time class="timeline-period" datetime="2013-05">May 2013 – Apr 2015</time>
-              <span class="timeline-company">
-                <a href="https://www.microsoft.com/" target="_blank" rel="noopener">Microsoft</a>
-              </span>
-              <p class="timeline-contract">Contract via Infosys · Redmond, WA</p>
-              <h3 class="timeline-role">Senior Software Development Engineer</h3>
-              <div class="role-splits" aria-label="Software Development 60%, Team Management 30%, Architecture 10%">
-                <div class="role-splits-bar">
-                  <div style="width:60%" title="Software Development 60%"></div>
-                  <div style="width:30%" title="Team Management 30%"></div>
-                  <div style="width:10%" title="Architecture 10%"></div>
-                </div>
-                <p class="role-splits-labels">Dev 60% · Lead 30% · Arch 10%</p>
-              </div>
-              <ul class="timeline-bullets">
+          <div class="exp-entry">
+            <div class="exp-meta">
+              <time class="exp-date" datetime="2013-05">May 2013 – Apr 2015</time>
+              <span class="exp-co"><a href="https://www.microsoft.com/" target="_blank" rel="noopener">Microsoft</a></span>
+              <span class="exp-contract">Contract via Infosys · Redmond, WA</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Senior Software Development Engineer</h3>
+              <ul class="exp-bullets">
                 <li>Led and managed a 19-person global cross-functional team developing and sustaining applications supporting Microsoft partners worldwide.</li>
               </ul>
             </div>
-          </li>
+          </div>
 
           <!-- BP via Infosys -->
-          <li class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <time class="timeline-period" datetime="2011-10">Oct 2011 – May 2013</time>
-              <span class="timeline-company">BP</span>
-              <p class="timeline-contract">Contract via Infosys</p>
-              <h3 class="timeline-role">Senior Software Development Engineer</h3>
-              <div class="role-splits" aria-label="Software Development 80%, Architecture 20%">
-                <div class="role-splits-bar">
-                  <div style="width:80%" title="Software Development 80%"></div>
-                  <div style="width:20%" title="Architecture 20%"></div>
-                </div>
-                <p class="role-splits-labels">Dev 80% · Arch 20%</p>
-              </div>
-              <ul class="timeline-bullets">
+          <div class="exp-entry">
+            <div class="exp-meta">
+              <time class="exp-date" datetime="2011-10">Oct 2011 – May 2013</time>
+              <span class="exp-co">BP</span>
+              <span class="exp-contract">Contract via Infosys</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Senior Software Development Engineer</h3>
+              <ul class="exp-bullets">
                 <li>Built custom webparts and reusable components for BP's offshore operations site, enabling early detection and mitigation of pipeline faults.</li>
                 <li>Proposed a new reference architecture model for custom video upload, transcoding, hosting, and playback in SharePoint 2010.</li>
               </ul>
             </div>
-          </li>
+          </div>
 
           <!-- Walmart via Infosys -->
           <!-- ⚠ Timeline note: this entry (May 2007–May 2012) overlaps with BP (Oct 2011–May 2013)
                by ~7 months; SQL Server Migration Assistant is a Microsoft product — please verify
                dates and project attribution before next publish. -->
-          <li class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <time class="timeline-period" datetime="2007-05">May 2007 – May 2012</time>
-              <span class="timeline-company">Walmart</span>
-              <p class="timeline-contract">Contract via Infosys</p>
-              <h3 class="timeline-role">Software Development Engineer</h3>
-              <div class="role-splits" aria-label="Software Development 90%, Architecture 10%">
-                <div class="role-splits-bar">
-                  <div style="width:90%" title="Software Development 90%"></div>
-                  <div style="width:10%" title="Architecture 10%"></div>
-                </div>
-                <p class="role-splits-labels">Dev 90% · Arch 10%</p>
-              </div>
-              <ul class="timeline-bullets">
+          <div class="exp-entry">
+            <div class="exp-meta">
+              <time class="exp-date" datetime="2007-05">May 2007 – May 2012</time>
+              <span class="exp-co">Walmart</span>
+              <span class="exp-contract">Contract via Infosys</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Software Development Engineer</h3>
+              <ul class="exp-bullets">
                 <li>Developed the console version of SQL Server Migration Assistant, supporting migration of MySQL and Oracle projects to SQL Server.</li>
                 <li>Reengineered an application-wide search tool for the Walmart pharmacy application.</li>
               </ul>
             </div>
-          </li>
+          </div>
 
-        </ol>
+        </div>
       </div>
     </section>
 
@@ -298,86 +230,61 @@
     ==================================================== -->
     <section id="projects" class="section">
       <div class="container">
-        <h2 class="section-title reveal">Independent Projects</h2>
-        <div class="projects-grid">
+        <h2 class="section-title"><span class="section-num">02 —</span> Independent Projects</h2>
+        <div class="proj-list">
 
           <!-- TransitLab -->
-          <article class="project-card reveal">
-            <div class="project-header">
-              <h3 class="project-title">TransitLab</h3>
-              <span class="project-badge">Live</span>
+          <article class="proj-entry">
+            <div class="proj-main">
+              <h3 class="proj-name">TransitLab</h3>
+              <p class="proj-desc">
+                Exoplanet transit search &amp; vetting on NASA Kepler archive data: BLS period
+                search, alias correction, and an honest-features ML classifier trained on the
+                NASA Exoplanet Archive.
+              </p>
+              <p class="proj-stack">Python · Lightkurve/MAST · scikit-learn · Postgres (Neon) · GitHub Actions · Render</p>
             </div>
-            <p class="project-desc">
-              Exoplanet transit search &amp; vetting on NASA Kepler archive data: BLS period
-              search, alias correction, and an honest-features ML classifier trained on the
-              NASA Exoplanet Archive.
-            </p>
-            <div class="project-metrics">
-              <span class="metric-chip">72% known-system recovery (36/50)</span>
-              <span class="metric-chip">95% synthetic-injection recovery</span>
-              <span class="metric-chip">0% false-positive rate</span>
-            </div>
-            <div class="project-footer">
-              <div class="project-stack">
-                Python · Lightkurve/MAST · scikit-learn · Postgres (Neon) · GitHub Actions · Render
-              </div>
-              <div class="project-links">
-                <a href="https://transitlab.onrender.com/" target="_blank" rel="noopener" class="btn btn-outline">Live site ↗</a>
-              </div>
+            <div class="proj-aside">
+              <p class="proj-metrics">72% known-system recovery (36/50) · 95% synthetic-injection recovery · 0% false-positive rate</p>
+              <p class="proj-links"><a href="https://transitlab.onrender.com/" target="_blank" rel="noopener">Live site ↗</a></p>
             </div>
           </article>
 
           <!-- FireCluster CA -->
-          <article class="project-card reveal">
-            <div class="project-header">
-              <h3 class="project-title">FireCluster CA</h3>
-              <span class="project-badge">Live</span>
+          <article class="proj-entry">
+            <div class="proj-main">
+              <h3 class="proj-name">FireCluster CA</h3>
+              <p class="proj-desc">
+                Live California wildfire tracker built on NASA FIRMS satellite data, with
+                clustering and a public GeoJSON API.
+              </p>
+              <p class="proj-stack">Python · FastAPI · NASA FIRMS · Render</p>
             </div>
-            <p class="project-desc">
-              Live California wildfire tracker built on NASA FIRMS satellite data, with
-              clustering and a public GeoJSON API.
-            </p>
-            <div class="project-metrics">
-              <span class="metric-chip">Live GeoJSON API</span>
-              <span class="metric-chip">NASA FIRMS near-real-time</span>
-              <span class="metric-chip">$0/month</span>
-            </div>
-            <div class="project-footer">
-              <div class="project-stack">
-                Python · FastAPI · NASA FIRMS · Render
-              </div>
-              <div class="project-links">
-                <a href="https://firecluster.onrender.com/" target="_blank" rel="noopener" class="btn btn-outline">Live site ↗</a>
-              </div>
+            <div class="proj-aside">
+              <p class="proj-metrics">Live GeoJSON API · NASA FIRMS near-real-time · $0/month</p>
+              <p class="proj-links"><a href="https://firecluster.onrender.com/" target="_blank" rel="noopener">Live site ↗</a></p>
             </div>
           </article>
 
           <!-- Kaffiene -->
-          <article class="project-card reveal">
-            <div class="project-header">
-              <h3 class="project-title">Kaffiene</h3>
-              <span class="project-badge">Shipped</span>
+          <article class="proj-entry">
+            <div class="proj-main">
+              <h3 class="proj-name">Kaffiene</h3>
+              <p class="proj-desc">
+                A mobile app for tracking and refining coffee brews — log brew method, bean
+                origin, grind size, dose, yield, water temperature and tasting notes, attach
+                photos and save recipes. All data stays on-device: no account, no cloud, no ads.
+              </p>
+              <p class="proj-stack">Expo / React Native · TypeScript · SQLite · EAS Build + GitHub Actions</p>
             </div>
-            <p class="project-desc">
-              A mobile app for tracking and refining coffee brews — log brew method, bean
-              origin, grind size, dose, yield, water temperature and tasting notes, attach
-              photos and save recipes. All data stays on-device: no account, no cloud, no ads.
-            </p>
-            <div class="project-metrics">
-              <span class="metric-chip">Shipped iOS + Android</span>
-              <span class="metric-chip">On-device only</span>
-              <span class="metric-chip">Built from scratch</span>
-            </div>
-            <div class="project-footer">
-              <div class="project-stack">
-                Expo / React Native · TypeScript · SQLite · EAS Build + GitHub Actions
-              </div>
-              <div class="project-links">
-                <a href="https://apps.apple.com/app/id6757625273" target="_blank" rel="noopener" class="btn btn-outline">App Store ↗</a>
-                <a href="https://play.google.com/store/apps/details?id=com.kaffiene.app" target="_blank" rel="noopener" class="btn btn-outline">Google Play ↗</a>
-                <a href="https://github.com/Kottugumada/Kaffiene" target="_blank" rel="noopener" class="btn btn-outline">GitHub ↗</a>
-              </div>
-              <a href="https://kottugumada.github.io/Kaffiene/privacy-policy" target="_blank" rel="noopener" class="project-privacy">Privacy Policy</a>
+            <div class="proj-aside">
+              <p class="proj-metrics">Shipped iOS + Android · On-device only · Built from scratch</p>
+              <p class="proj-links">
+                <a href="https://apps.apple.com/app/id6757625273" target="_blank" rel="noopener">App Store ↗</a> ·
+                <a href="https://play.google.com/store/apps/details?id=com.kaffiene.app" target="_blank" rel="noopener">Google Play ↗</a> ·
+                <a href="https://github.com/Kottugumada/Kaffiene" target="_blank" rel="noopener">GitHub ↗</a>
+              </p>
+              <a href="https://kottugumada.github.io/Kaffiene/privacy-policy" target="_blank" rel="noopener" class="proj-privacy">Privacy Policy</a>
             </div>
           </article>
 
@@ -388,22 +295,19 @@
     <!-- SKILLS -->
     <section id="skills" class="section section--alt">
       <div class="container">
-        <h2 class="section-title reveal">Skills</h2>
-        <div class="skills-grid">
+        <h2 class="section-title"><span class="section-num">03 —</span> Skills</h2>
+        <div class="skills-cols">
 
-          <div class="skill-group reveal">
-            <h3 class="skill-group-title">Languages</h3>
-            <ul class="skill-tags" role="list">
+          <div class="skill-col">
+            <h3 class="skill-heading">Languages</h3>
+            <ul class="skill-list" role="list">
               <li>C# / .NET</li>
               <li>Python</li>
               <li>TypeScript / JavaScript</li>
               <li>SQL</li>
             </ul>
-          </div>
-
-          <div class="skill-group reveal">
-            <h3 class="skill-group-title">Cloud &amp; Platforms</h3>
-            <ul class="skill-tags" role="list">
+            <h3 class="skill-heading">Cloud &amp; Platforms</h3>
+            <ul class="skill-list" role="list">
               <li>Azure</li>
               <li>AWS</li>
               <li>GitHub Actions</li>
@@ -411,38 +315,32 @@
             </ul>
           </div>
 
-          <div class="skill-group reveal">
-            <h3 class="skill-group-title">Frameworks &amp; APIs</h3>
-            <ul class="skill-tags" role="list">
+          <div class="skill-col">
+            <h3 class="skill-heading">Frameworks &amp; APIs</h3>
+            <ul class="skill-list" role="list">
               <li>REST APIs</li>
               <li>FastAPI</li>
               <li>Angular</li>
               <li>scikit-learn</li>
             </ul>
-          </div>
-
-          <div class="skill-group reveal">
-            <h3 class="skill-group-title">Databases</h3>
-            <ul class="skill-tags" role="list">
+            <h3 class="skill-heading">Databases</h3>
+            <ul class="skill-list" role="list">
               <li>SQL Server</li>
               <li>PostgreSQL</li>
               <li>Azure SQL</li>
             </ul>
           </div>
 
-          <div class="skill-group reveal">
-            <h3 class="skill-group-title">Leadership</h3>
-            <ul class="skill-tags" role="list">
+          <div class="skill-col">
+            <h3 class="skill-heading">Leadership</h3>
+            <ul class="skill-list" role="list">
               <li>Global team management</li>
               <li>Architecture &amp; design</li>
               <li>Agile / Scrum</li>
               <li>Mentoring</li>
             </ul>
-          </div>
-
-          <div class="skill-group reveal">
-            <h3 class="skill-group-title">Certifications</h3>
-            <ul class="skill-tags" role="list">
+            <h3 class="skill-heading">Certifications</h3>
+            <ul class="skill-list" role="list">
               <li>Azure Developer Associate · 2019</li>
               <li>B.E., Andhra University · 2007</li>
             </ul>
@@ -457,28 +355,21 @@
     ==================================================== -->
     <section id="beyond" class="section">
       <div class="container">
-        <h2 class="section-title reveal">Beyond Code</h2>
-        <div class="beyond-grid">
-
-          <div class="beyond-block reveal">
-            <picture>
-              <source srcset="img/beyond-code-hero.webp" type="image/webp">
-              <img class="beyond-photo" src="img/beyond-code-hero.jpg" alt="Lagoon Nebula (M8) — deep-sky astrophotography" loading="lazy">
-            </picture>
-            <div class="beyond-body">
-              <div class="beyond-icon" aria-hidden="true">✦</div>
-              <div class="beyond-text">
-                <h3 class="beyond-heading">Astrophotography</h3>
-                <p>
-                  Amateur astrophotographer shooting deep-sky objects from Bortle 4 skies
-                  in Morgan Hill, CA with a ZWO Seestar. Published as
-                  <a href="https://www.instagram.com/lightyears.near/" target="_blank" rel="noopener">@lightyears.near</a>
-                  on Instagram.
-                </p>
-              </div>
-            </div>
-          </div>
-
+        <h2 class="section-title"><span class="section-num">04 —</span> Beyond Code</h2>
+        <div class="beyond-banner-wrap">
+          <picture>
+            <source srcset="img/beyond-code-hero.webp" type="image/webp">
+            <img class="beyond-banner" src="img/beyond-code-hero.jpg" alt="Lagoon Nebula (M8) — deep-sky astrophotography" loading="lazy" style="object-position: center 35%">
+          </picture>
+        </div>
+        <div class="beyond-content">
+          <h3 class="beyond-heading">Astrophotography</h3>
+          <p class="beyond-body-text">
+            Amateur astrophotographer shooting deep-sky objects from Bortle 4 skies
+            in Morgan Hill, CA with a ZWO Seestar. Published as
+            <a href="https://www.instagram.com/lightyears.near/" target="_blank" rel="noopener">@lightyears.near</a>
+            on Instagram.
+          </p>
         </div>
       </div>
     </section>
